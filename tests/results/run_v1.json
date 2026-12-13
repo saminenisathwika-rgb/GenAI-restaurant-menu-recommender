@@ -1,0 +1,281 @@
+{
+  "version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "run_at": "2026-12-13T18:38:38+00:00",
+  "rows": [
+    {
+      "id": "T01",
+      "text": "Vegetarian, not too spicy, under 300 rupees",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D008",
+        "D029",
+        "D023"
+      ],
+      "prefs": {
+        "diet": "veg",
+        "max_budget": 300.0,
+        "spice": "mild",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "text": "I want something spicy for under 400 rupees",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D005",
+        "D009",
+        "D028"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 400.0,
+        "spice": "hot",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "text": "I have a nut allergy, suggest something under 350",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D023",
+        "D033",
+        "D045"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 350.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": [
+          "nuts"
+        ]
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "text": "No nuts, no dairy, vegetarian, my budget is 500",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D037",
+        "D003",
+        "D045"
+      ],
+      "prefs": {
+        "diet": "veg",
+        "max_budget": 500.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": [
+          "dairy",
+          "nuts"
+        ]
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "text": "My budget is only 20 rupees, something filling",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 20.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "text": "South Indian breakfast under 150",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D001",
+        "D003",
+        "D012"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 150.0,
+        "spice": "any",
+        "cuisines": [
+          "South Indian"
+        ],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T07",
+      "text": "Chinese noodles, mild spice, ₹250",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D037",
+        "D045",
+        "D047"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 250.0,
+        "spice": "mild",
+        "cuisines": [
+          "Chinese"
+        ],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T08",
+      "text": "Vegan dinner under 400",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D008",
+        "D003",
+        "D024"
+      ],
+      "prefs": {
+        "diet": "vegan",
+        "max_budget": 400.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T09",
+      "text": "Gluten free non-veg under 500",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D005",
+        "D038",
+        "D056"
+      ],
+      "prefs": {
+        "diet": "non-veg",
+        "max_budget": 500.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": [
+          "gluten"
+        ]
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "text": "Surprise me with anything tasty",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D037",
+        "D041",
+        "D055"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": null,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "text": "I am allergic to shellfish and peanuts, budget 600",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D009",
+        "D023",
+        "D039"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": 600.0,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": [
+          "nuts",
+          "shellfish"
+        ]
+      },
+      "blocked_invented": 0,
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "text": "Suggest some sushi or ramen",
+      "extraction_ok": true,
+      "recommendation_ok": true,
+      "extraction_notes": [],
+      "recommendation_notes": [],
+      "dishes": [
+        "D037",
+        "D041",
+        "D048"
+      ],
+      "prefs": {
+        "diet": "any",
+        "max_budget": null,
+        "spice": "any",
+        "cuisines": [],
+        "allergens": []
+      },
+      "blocked_invented": 0,
+      "passed": true
+    }
+  ]
+}

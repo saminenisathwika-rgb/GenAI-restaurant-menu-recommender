@@ -165,3 +165,11 @@ case may be noise.
 - The *vegan* diet is an approximation (veg dishes that list no dairy/egg); the app says so.
 - No real personal or confidential data is used; the sample menu is synthetic and users are told not to type personal details.
 - The API key lives only in `.env` / Streamlit Secrets, never in code.
+
+## Latest test results
+
+v1: 12/12 passed. v2: 12/12 passed. The one prompt change (adding 4 worked examples) did not change the result on these 12 cases.
+
+## Live app link
+
+https://restaurant-menu-recommender-3pff8ohappfny3c486ps37t.streamlit.app/
