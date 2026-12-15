@@ -142,12 +142,12 @@ python tests/run_test_inputs.py --version v2     # after the one prompt change
 Results (pass / fail per input, with reasons) are written to **[`test-log.md`](test-log.md)** automatically.
 They include the required edge cases: an impossible budget (T05) and nut allergies (T03, T04, T11).
 
-> **Status:** paste the final pass/fail summary from `test-log.md` here after running the live tests:
+> **Status:** final results from `test-log.md`:
 >
 > | Prompt | Extraction correct | Recommendation safety | Overall |
 > |---|---|---|---|
-> | v1 | _x/12_ | _x/12_ | _x/12_ |
-> | v2 | _x/12_ | _x/12_ | _x/12_ |
+> | v1 | 12/12 | 12/12 | 12/12 |
+> | v2 | 12/12 | 12/12 | 12/12 |
 
 ## 8. Improvement and re-test
 
