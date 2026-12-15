@@ -7,7 +7,7 @@ A customer types one sentence ("vegetarian, not too spicy, under ₹300, no nuts
 **3 dishes and a main + side combo, only from the uploaded menu**. Allergens, diet and budget are filtered with
 pandas *before* the AI is called, and every dish the AI returns is verified against the menu.
 
-**Live app:** `<paste your Streamlit Community Cloud link here>`
+**Live app:** https://restaurant-menu-recommender-3pff8ohappfny3c486ps37t.streamlit.app/
 
 ---
 
